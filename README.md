@@ -7,7 +7,7 @@ Lawrence, Kansas • <paul.calnon@gmail.com> • [linkedin.com/in/paulcalnon-365
 
 ## Executive Summary
 
-Principal-level DevOps leader with 15+ years building highly available platforms, leading large-scale cloud migrations, and automating delivery for mission-critical products. Expert in distributed systems, infrastructure-as-code, SRE practices, and AI-assisted automation. Trusted advisor to C-level stakeholders who translates business objectives into resilient architectures that enable rapid experimentation without sacrificing reliability.
+Principal-level DevOps leader with 15+ years building highly available platforms, leading large-scale cloud migrations, and automating delivery for mission-critical products. Expert in distributed systems, infrastructure-as-code, SRE practices, and AI-assisted automation. Trusted advisor to C-level stakeholders, translating business objectives into resilient architectures that enable rapid experimentation without sacrificing reliability.
 
 ## Core Competencies
 
